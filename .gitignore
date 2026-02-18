@@ -1,0 +1,66 @@
+
+---
+
+## .gitignore
+
+This version **does NOT ignore markdown files**, so your `.md` files will be committed.
+
+```gitignore
+# ==============================
+# Build Artifacts
+# ==============================
+
+build/
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.dylib
+
+# ==============================
+# Debug / Logs
+# ==============================
+
+*.log
+*.stackdump
+
+# ==============================
+# Editor / IDE
+# ==============================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ==============================
+# OS Files
+# ==============================
+
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Coverage / Analysis
+# ==============================
+
+*.gcda
+*.gcno
+*.gcov
+coverage/
+
+# ==============================
+# Temporary Files
+# ==============================
+
+tmp/
+.cache/
+
+# ==============================
+# Keep Markdown Files
+# ==============================
+
+!*.md
